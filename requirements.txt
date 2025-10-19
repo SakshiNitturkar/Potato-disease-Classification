@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn[standard]
+tensorflow==2.12.0
+pillow
+numpy
+python-multipart
+aiofiles
+scikit-learn
+matplotlib
+requests
